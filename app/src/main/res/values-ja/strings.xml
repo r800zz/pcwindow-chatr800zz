@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="viewer_url_hint">Viewer URL</string>
+    <string name="connect">接続</string>
+    <string name="first_connection">ChatR800ZZに表示されたViewer URLを入力してください。</string>
+    <string name="invalid_viewer_url">ChatR800ZZに表示されたHTTPSのViewer URLを入力してください。例 https://192.168.1.10:8443/b/</string>
+    <string name="connecting">ChatR800ZZのビューアーを開いています…</string>
+    <string name="disconnected">切断しました。「接続」でビューアーを開き直せます。</string>
+    <string name="connection_error">ビューアーを開けません。Viewer URLとPCへのネットワーク接続を確認してください。</string>
+    <string name="certificate_error">HTTPS証明書を確認できません。Viewer URLを確認し、PCのChatR800ZZ-HTTPS-CA.cerを信頼するよう設定してください。</string>
+    <string name="http_error">PCからHTTP %1$dが返りました。ChatR800ZZに表示されたViewer URLを確認してください。</string>
+    <string name="viewer_stopped">ビューアーが終了しました。「接続」で開き直せます。</string>
+</resources>

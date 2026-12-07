@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name" translatable="false">PCwindow-ChatR800ZZ</string>
+    <string name="viewer_url_hint">Viewer URL</string>
+    <string name="connect">Connect</string>
+    <string name="first_connection">Enter the Viewer URL from ChatR800ZZ.</string>
+    <string name="invalid_viewer_url">Enter the HTTPS Viewer URL from ChatR800ZZ, such as https://192.168.1.10:8443/b/</string>
+    <string name="connecting">Opening the ChatR800ZZ viewer…</string>
+    <string name="disconnected">Disconnected. Select Connect to open the viewer again.</string>
+    <string name="connection_error">Could not open the viewer. Check the Viewer URL and make sure this device can reach the PC.</string>
+    <string name="certificate_error">The HTTPS certificate could not be verified. Check the Viewer URL and trust the ChatR800ZZ-HTTPS-CA.cer certificate from the PC.</string>
+    <string name="http_error">The PC returned HTTP %1$d. Check the Viewer URL in ChatR800ZZ.</string>
+    <string name="viewer_stopped">The viewer closed unexpectedly. Select Connect to reopen it.</string>
+</resources>
