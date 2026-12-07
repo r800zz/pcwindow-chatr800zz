@@ -4,7 +4,12 @@ PCwindow is a 2D Android client for the PC Window Server and PC Browser Server b
 
 ## Connect
 
-Start PC Window Server or PC Browser Server in ChatR800ZZ on your Windows PC. Enter the HTTPS **Viewer URL** shown by ChatR800ZZ in the Android app. If ChatR800ZZ uses its own HTTPS certificate authority, the Android device must trust the CA from that PC.
+1. Launch [ChatR800ZZ for Windows](https://github.com/r800zz/ChatR800ZZ).
+2. In ChatR800ZZ for Windows, check **WebXR Server/PC Server**.
+3. In ChatR800ZZ for Windows, click **PC Window Server** or **PC Browser Server**.
+4. In **PCwindow-ChatR800ZZ** on your VR headset or Android device, enter the WebXR URL shown in ChatR800ZZ for Windows, such as `192.168.1.102:8443`.
+
+The IP address can change. Restarting your Wi-Fi router or PC may change the URL.
 
 ## Build
 
