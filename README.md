@@ -1,8 +1,10 @@
 # PCwindow-ChatR800ZZ for PICO/Meta/Android
 
+[English](README.md) | [Русский](README_ru.md) | [Español](README_es.md) | [ภาษาไทย](README_th.md) | [中文](README_zh.md) | [한국어](README_ko.md) | [日本語](README_ja.md)
+
 Control PC applications or PC web browsers using a VR headset (such as a PICO or Meta device) or an Android device.
 You can interact with individual windows rather than the entire desktop.
-PCwindow is a 2D Android client for the PC Window Server and PC Browser Server built into [ChatR800ZZ](https://github.com/r800zz/ChatR800ZZ). It displays and controls a selected Windows app window or the built-in browser.
+PCwindow is a 2D Android client for the PC Window Server and PC Browser Server built into [ChatR800ZZ](https://github.com/r800zz/ChatR800ZZ/blob/main/README.md). It displays and controls a selected Windows app window or the built-in browser.
 
 ## Download
 
@@ -10,7 +12,7 @@ PCwindow is a 2D Android client for the PC Window Server and PC Browser Server b
 
 ## Connect
 
-1. Launch [ChatR800ZZ for Windows](https://github.com/r800zz/ChatR800ZZ).
+1. Launch [ChatR800ZZ for Windows](https://github.com/r800zz/ChatR800ZZ/blob/main/README.md).
 2. In ChatR800ZZ for Windows, check **WebXR Server/PC Server**.
 3. In ChatR800ZZ for Windows, click **PC Window Server** or **PC Browser Server**.
 4. In **PCwindow-ChatR800ZZ** on your VR headset or Android device, enter the WebXR URL shown in ChatR800ZZ for Windows, such as `192.168.1.102:8443`.

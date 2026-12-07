@@ -1,0 +1,24 @@
+# PCwindow-ChatR800ZZ for PICO/Meta/Android
+
+[English](README.md) | [Русский](README_ru.md) | [Español](README_es.md) | [ภาษาไทย](README_th.md) | [中文](README_zh.md) | [한국어](README_ko.md) | [日本語](README_ja.md)
+
+ควบคุมแอปพลิเคชันหรือเว็บเบราว์เซอร์บนพีซีจากแว่น VR เช่น อุปกรณ์ของ PICO หรือ Meta หรือจากอุปกรณ์ Android
+คุณสามารถโต้ตอบกับหน้าต่างแต่ละหน้าต่างได้ แทนที่จะโต้ตอบกับเดสก์ท็อปทั้งหมด
+PCwindow เป็นไคลเอนต์ Android แบบ 2D สำหรับ PC Window Server และ PC Browser Server ที่มีอยู่ใน [ChatR800ZZ](https://github.com/r800zz/ChatR800ZZ/blob/main/README_th.md) ใช้ดูและควบคุมหน้าต่างแอป Windows ที่เลือกหรือเว็บเบราว์เซอร์ในตัวได้
+
+## ดาวน์โหลด
+
+[ดาวน์โหลด APK เวอร์ชันล่าสุด](https://github.com/r800zz/pcwindow-chatr800zz/releases/latest)
+
+## การเชื่อมต่อ
+
+1. เปิด [ChatR800ZZ for Windows](https://github.com/r800zz/ChatR800ZZ/blob/main/README_th.md)
+2. ใน ChatR800ZZ for Windows ให้ทำเครื่องหมายในช่อง **WebXR Server/PC Server**
+3. ใน ChatR800ZZ for Windows ให้คลิก **PC Window Server** หรือ **PC Browser Server**
+4. ใน **PCwindow-ChatR800ZZ** บนแว่น VR หรืออุปกรณ์ Android ให้ป้อน URL ของ WebXR ที่แสดงใน ChatR800ZZ for Windows เช่น `192.168.1.102:8443`
+
+ที่อยู่ IP อาจเปลี่ยนได้ เมื่อรีสตาร์ตเราเตอร์ Wi-Fi หรือพีซี URL อาจเปลี่ยน
+
+## การบิลด์
+
+ติดตั้ง JDK 21 และ Android SDK 36.1 แล้วเปิดโปรเจกต์ใน Android Studio หรือรัน `gradlew.bat assembleDebug` บน Windows แอปต้องใช้ Android 10 (API 29) ขึ้นไป
