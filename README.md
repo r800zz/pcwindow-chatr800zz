@@ -1,5 +1,7 @@
 # PCwindow-ChatR800ZZ
 
+Control PC applications or PC web browsers using a VR headset (such as a PICO or Meta device) or an Android device.
+You can interact with individual windows rather than the entire desktop.
 PCwindow is a 2D Android client for the PC Window Server and PC Browser Server built into [ChatR800ZZ](https://github.com/r800zz/ChatR800ZZ). It displays and controls a selected Windows app window or the built-in browser.
 
 ## Connect
