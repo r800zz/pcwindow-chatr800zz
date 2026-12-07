@@ -1,4 +1,4 @@
-# PCwindow-ChatR800ZZ
+# PCwindow-ChatR800ZZ for PICO/Meta/Android
 
 Control PC applications or PC web browsers using a VR headset (such as a PICO or Meta device) or an Android device.
 You can interact with individual windows rather than the entire desktop.
