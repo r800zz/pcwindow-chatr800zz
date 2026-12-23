@@ -7,7 +7,7 @@ val signReleaseForLocalRun = providers
     .asText.map { it.trim() == "true" }.orElse(false)
 
 android {
-    namespace = "com.example.pcwindow"
+    namespace = "com.r800zz.pcwindow"
     compileSdk {
         version = release(36) {
             minorApiLevel = 1
@@ -15,11 +15,11 @@ android {
     }
 
     defaultConfig {
-        applicationId = "com.example.pcwindow"
+        applicationId = "com.r800zz.pcwindow"
         minSdk = 29
         targetSdk = 36
-        versionCode = 1
-        versionName = "1.0"
+        versionCode = 2
+        versionName = "0.2"
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }
