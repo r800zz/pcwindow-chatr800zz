@@ -24,6 +24,11 @@ No es posible establecer la conexión si el PC utiliza una conexión de fibra ó
 
 La dirección IP puede cambiar. Si reinicias el router Wi-Fi o el PC, es posible que cambie la URL.
 
+## Alternativa a esta aplicación
+
+También puede conectarse a ChatR800ZZ mediante un navegador web aceptando la advertencia del certificado HTTPS.  
+La versión APK no requiere este paso.  
+
 ## Compilación
 
 Con JDK 21 y Android SDK 36.1 instalados, abre el proyecto en Android Studio o ejecuta `gradlew.bat assembleDebug` en Windows. La aplicación requiere Android 10 (API 29) o una versión posterior.
