@@ -10,6 +10,12 @@ PCwindowは、[ChatR800ZZ](https://github.com/r800zz/ChatR800ZZ/blob/main/README
 
 [最新版のAPKをダウンロード](https://github.com/r800zz/pcwindow-chatr800zz/releases/latest)
 
+## PCとの接続条件
+無線LAN接続をします。  
+Android系デバイス(PICO/Metaを含む)とWindows PCが同じWi-Fiルーターに接続されている必要があります。  
+Androidスマートフォン及びAndroidタブレットはWi-Fi接続する必要があります。  
+PCが光ファイバー回線、Android端末がモバイル回線という組み合わせでは接続できません。
+
 ## 接続
 
 1. [ChatR800ZZ for Windows](https://github.com/r800zz/ChatR800ZZ/blob/main/README_ja.md)を起動します。
