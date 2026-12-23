@@ -10,6 +10,11 @@ PCwindow는 [ChatR800ZZ](https://github.com/r800zz/ChatR800ZZ/blob/main/README_k
 
 [최신 APK 다운로드](https://github.com/r800zz/pcwindow-chatr800zz/releases/latest)
 
+## PC 연결 조건
+무선 LAN 연결이 필요합니다.  
+Android 기기(PICO 및 Meta 헤드셋 포함)와 Windows PC는 동일한 Wi-Fi 라우터에 연결되어 있어야 합니다. Android 스마트폰과 태블릿은 Wi-Fi에 연결되어 있어야 합니다.  
+PC는 광인터넷을 사용하고 Android 기기는 모바일 데이터 네트워크를 사용하는 경우 연결할 수 없습니다.
+
 ## 연결
 
 1. [ChatR800ZZ for Windows](https://github.com/r800zz/ChatR800ZZ/blob/main/README_ko.md)를 실행합니다.
