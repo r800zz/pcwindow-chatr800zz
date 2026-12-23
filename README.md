@@ -29,6 +29,8 @@ The IP address can change. Restarting your Wi-Fi router or PC may change the URL
 
 You can also connect to ChatR800ZZ using a web browser by accepting the HTTPS certificate warning.  
 The APK version does not require this step.  
+In a web browser, you must include `https://` and `/b/`, as in `https://192.168.1.104:8443/b/`.  
+In the APK version, you can omit them and simply enter `192.168.1.104:8443`.  
 
 ## Build
 
