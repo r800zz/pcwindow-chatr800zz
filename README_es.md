@@ -12,7 +12,8 @@ PCwindow es un cliente 2D para Android que se conecta a PC Window Server y PC Br
 
 ## Requisitos de conexión al PC
 Se requiere una conexión de red local inalámbrica.  
-El dispositivo Android (incluidos los visores PICO y Meta) y el PC con Windows deben estar conectados al mismo router Wi-Fi. Los teléfonos y las tabletas Android deben conectarse mediante Wi-Fi.  
+El dispositivo Android (incluidos los visores PICO y Meta) y el PC con Windows deben estar conectados al mismo router Wi-Fi.  
+Los teléfonos y las tabletas Android deben conectarse mediante Wi-Fi.  
 No es posible establecer la conexión si el PC utiliza una conexión de fibra óptica y el dispositivo Android utiliza datos móviles.
 
 ## Conexión
