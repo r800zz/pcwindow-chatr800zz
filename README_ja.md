@@ -25,6 +25,11 @@ PCが光ファイバー回線、Android端末がモバイル回線という組�
 
 IPアドレスは変わることがあります。Wi-FiルーターやPCを再起動すると、URLが変わる場合があります。
 
+## このアプリの代替
+
+ウェブブラウザーでも、HTTPS証明書の警告を承認することでChatR800ZZに接続できます。  
+APK版ではこの操作は不要です。  
+
 ## ビルド
 
 JDK 21とAndroid SDK 36.1を用意し、Android Studioでプロジェクトを開くか、Windowsで `gradlew.bat assembleDebug` を実行します。アプリの動作にはAndroid 10（API 29）以降が必要です。
