@@ -24,6 +24,11 @@ You cannot connect if your PC uses a fiber-optic internet connection while your 
 
 The IP address can change. Restarting your Wi-Fi router or PC may change the URL.
 
+## Alternative to This App
+
+You can also connect to ChatR800ZZ using a web browser by accepting the HTTPS certificate warning.  
+The APK version does not require this step.  
+
 ## Build
 
 Open the project in Android Studio with JDK 21 and Android SDK 36.1 installed, or run `gradlew.bat assembleDebug` on Windows. The app requires Android 10 (API 29) or later.
