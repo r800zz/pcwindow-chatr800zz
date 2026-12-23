@@ -12,7 +12,8 @@ PCwindow 是一个 2D Android 客户端，用于连接 [ChatR800ZZ](https://gith
 
 ## PC 连接条件
 需要使用无线局域网连接。  
-Android 设备（包括 PICO 和 Meta 头显）和 Windows PC 必须连接到同一个 Wi-Fi 路由器。Android 智能手机和平板电脑必须通过 Wi-Fi 连接。  
+Android 设备（包括 PICO 和 Meta 头显）和 Windows PC 必须连接到同一个 Wi-Fi 路由器。  
+Android 智能手机和平板电脑必须通过 Wi-Fi 连接。  
 如果 PC 使用光纤宽带，而 Android 设备使用移动数据网络，则无法连接。
 
 ## 连接
