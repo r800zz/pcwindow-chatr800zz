@@ -10,6 +10,11 @@ PCwindow เป็นไคลเอนต์ Android แบบ 2D สำหร�
 
 [ดาวน์โหลด APK เวอร์ชันล่าสุด](https://github.com/r800zz/pcwindow-chatr800zz/releases/latest)
 
+## เงื่อนไขการเชื่อมต่อกับพีซี
+ต้องใช้การเชื่อมต่อผ่านเครือข่าย LAN ไร้สาย  
+อุปกรณ์ Android (รวมถึงแว่น VR ของ PICO และ Meta) และพีซี Windows ต้องเชื่อมต่อกับเราเตอร์ Wi-Fi ตัวเดียวกัน สมาร์ทโฟนและแท็บเล็ต Android ต้องเชื่อมต่อผ่าน Wi-Fi  
+ไม่สามารถเชื่อมต่อได้หากพีซีใช้อินเทอร์เน็ตผ่านใยแก้วนำแสง แต่อุปกรณ์ Android ใช้อินเทอร์เน็ตผ่านเครือข่ายมือถือ
+
 ## การเชื่อมต่อ
 
 1. เปิด [ChatR800ZZ for Windows](https://github.com/r800zz/ChatR800ZZ/blob/main/README_th.md)
