@@ -1,4 +1,4 @@
-package com.example.pcwindow;
+package com.r800zz.pcwindow;
 
 import java.net.URI;
 import java.net.URISyntaxException;
