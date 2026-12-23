@@ -24,6 +24,11 @@ Android 设备（包括 PICO 和 Meta 头显）和 Windows PC 必须连接到同
 
 IP 地址可能会变化。重启 Wi-Fi 路由器或电脑后，URL 可能会改变。
 
+## 此应用的替代方案
+
+您也可以使用网页浏览器，接受 HTTPS 证书警告后连接到 ChatR800ZZ。  
+APK 版本无需此操作。  
+
 ## 构建
 
 安装 JDK 21 和 Android SDK 36.1 后，在 Android Studio 中打开项目，或在 Windows 上运行 `gradlew.bat assembleDebug`。应用要求 Android 10（API 29）或更高版本。
