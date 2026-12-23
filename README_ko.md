@@ -24,6 +24,11 @@ PC는 광인터넷을 사용하고 Android 기기는 모바일 데이터 네트�
 
 IP 주소는 바뀔 수 있습니다. Wi-Fi 공유기나 PC를 다시 시작하면 URL이 변경될 수 있습니다.
 
+## 이 앱의 대안
+
+웹 브라우저에서도 HTTPS 인증서 경고를 수락하면 ChatR800ZZ에 연결할 수 있습니다.  
+APK 버전에서는 이 과정이 필요하지 않습니다.  
+
 ## 빌드
 
 JDK 21과 Android SDK 36.1을 설치하고 Android Studio에서 프로젝트를 열거나, Windows에서 `gradlew.bat assembleDebug`를 실행합니다. 앱은 Android 10(API 29) 이상에서 작동합니다.
