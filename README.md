@@ -10,6 +10,11 @@ PCwindow is a 2D Android client for the PC Window Server and PC Browser Server b
 
 [Download the latest APK](https://github.com/r800zz/pcwindow-chatr800zz/releases/latest)
 
+## PC Connection Requirements
+A wireless LAN connection is required.  
+Your Android device (including PICO and Meta headsets) and Windows PC must be connected to the same Wi-Fi router. Android smartphones and tablets must be connected via Wi-Fi.  
+You cannot connect if your PC uses a fiber-optic internet connection while your Android device uses a mobile data connection.
+
 ## Connect
 
 1. Launch [ChatR800ZZ for Windows](https://github.com/r800zz/ChatR800ZZ/blob/main/README.md).
