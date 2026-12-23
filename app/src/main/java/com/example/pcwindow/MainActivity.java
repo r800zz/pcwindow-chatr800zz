@@ -1,4 +1,4 @@
-package com.example.pcwindow;
+package com.r800zz.pcwindow;
 
 import android.content.Context;
 import android.net.Uri;
